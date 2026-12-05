@@ -1,0 +1,69 @@
+.management-page .card {
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.management-page .btn-primary {
+    --bs-btn-bg: var(--primary-purple);
+    --bs-btn-border-color: var(--primary-purple);
+    --bs-btn-hover-bg: var(--primary-purple-dark);
+    --bs-btn-hover-border-color: var(--primary-purple-dark);
+}
+
+.management-page .management-filters:not([hidden]) {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px;
+}
+
+.management-page .management-filters .form-label {
+    flex: 1 1 11rem;
+    margin-bottom: 0;
+}
+
+.management-page .table > :not(caption) > * > * {
+    padding: 14px 16px;
+    border-color: var(--border);
+}
+
+.management-page .table thead th {
+    color: var(--muted-text);
+    background: #fafbfc;
+    white-space: nowrap;
+}
+
+.management-page .record-name {
+    font-weight: 700;
+}
+
+.management-page .tracking-patient {
+    width: min(100%, 25rem);
+    margin-bottom: 0;
+}
+.management-page [hidden] {
+    display: none !important;
+}
+
+.management-page .routine-card {
+    cursor: default;
+}
+
+.management-page .routine-facts {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 5px 12px;
+    font-size: 0.8rem;
+}
+
+.management-page .routine-facts dt {
+    color: var(--muted-text);
+    font-weight: 600;
+}
+
+.management-page .routine-facts dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+

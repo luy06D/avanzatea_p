@@ -50,16 +50,17 @@
                         </div>
 
                        <form id="loginForm">
+                            <div id="authMessage" role="status" hidden></div>
                             <div class="mb-3">
                                 <label class="form-label small fw-semibold">Email</label>
-                                <input type="email" class="form-control" placeholder="name@example.com" required>
+                                <input type="email" name="email" autocomplete="username" class="form-control" placeholder="name@example.com" required>
                             </div>
 
                             <div class="mb-3">
                                 <div class="d-flex justify-content-between align-items-center mb-1">
                                     <label class="form-label small fw-semibold mb-0">Password</label>
                                 </div>
-                                <input type="password" class="form-control" placeholder="Ingresa tu contraseña" required>
+                                <input type="password" name="password" autocomplete="current-password" class="form-control" placeholder="Ingresa tu contraseña" required>
                             </div>
 
                             <div class="form-check mb-3">

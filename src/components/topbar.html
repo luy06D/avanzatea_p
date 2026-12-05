@@ -1,7 +1,7 @@
 <!-- TOPBAR -->
 <header class="topbar">
 
-    <button class="mobile-menu-button" id="openSidebar">
+    <button class="mobile-menu-button" id="openSidebar" type="button" aria-label="Abrir menú" aria-controls="sidebarNavigation" aria-expanded="false">
         <i class="bi bi-list"></i>
     </button>
 
@@ -13,13 +13,11 @@
 
         <div class="user-profile">
 
-            <div class="avatar">
-                D
-            </div>  
+            <div class="avatar" id="userAvatar" aria-hidden="true"></div>
 
             <div class="user-info">
-                <strong id="userName">David</strong>
-                <span>Admin</span>
+                <strong id="userName"></strong>
+                <span id="userRole"></span>
             </div>
             <i class="bi bi-chevron-down user-arrow"></i>
         </div>
